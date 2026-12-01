@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sports Hub</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <style>
+
+        :root {
+            --navy: #1B2A49;
+            --green: #1FA97A;
+            --orange: #F77F00;
+            --blue: #3A86FF;
+            --bg: #F4F7FB;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--navy);
+        }
+
+        .circle-area {
+            padding-top: 120px;
+        }
+
+        .circle-list {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .first-circle {
+            position: relative;
+        }
+
+        .tag {
+            position: absolute;
+            width: 60px;
+            height: 110px;
+            bottom: calc(100% + 5px);
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+
+        .other-circles {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+
+        .circle {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            background: #D5DEE9;
+            border: 4px solid var(--green);
+        }
+
+        .circle:nth-child(2) {
+            border-color: var(--blue);
+        }
+
+        .circle:nth-child(3) {
+            border-color: var(--orange);
+        }
+
+        .circle:nth-child(4) {
+            border-color: var(--navy);
+        }
+
+
+        .box-img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            background: #D5DEE9;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(27, 42, 73, 0.15);
+        }
+
+
+        .intro-text {
+            background: white;
+            border-left: 5px solid var(--green);
+            border-radius: 8px;
+            padding: 16px;
+            box-shadow: 0 4px 12px rgba(27, 42, 73, 0.08);
+        }
+
+        .icon-circle {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            font-size: 26px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 10px;
+        }
+
+        .bg-green {
+            background: #D7F3E9;
+        }
+
+        .bg-orange {
+            background: #FFE5C7;
+        }
+
+        .bg-blue {
+            background: #DCE9FF;
+        }
+
+        .section-title {
+            color: var(--navy);
+            font-style: italic;
+            font-weight: 700;
+        }
+
+        .section-line {
+            border-top: 3px solid var(--orange);
+            opacity: 1;
+        }
+
+        @media (min-width: 576px) and (max-width: 991.98px) {
+
+            .circle-area {
+                padding-top: 60px;
+            }
+
+            .circle-list {
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+                gap: 20px;
+            }
+
+            .other-circles {
+                flex-direction: row;
+                gap: 15px;
+            }
+
+            .circle {
+                width: 60px;
+                height: 60px;
+            }
+
+            .tag {
+                width: 40px;
+                height: 50px;
+            }
+
+        }
+
+        @media (max-width: 575.98px) {
+
+            .circle-area {
+                padding-top: 0;
+            }
+
+            .circle-list {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+
+            .first-circle .circle {
+                width: 110px;
+                height: 110px;
+            }
+
+            .other-circles {
+                flex-direction: row;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .other-circles .circle {
+                width: 45px;
+                height: 45px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container py-4">
+    <div class="row g-4 mb-4">
+
+        <div class="col-lg-2">
+
+            <div class="circle-area">
+
+                <div class="circle-list">
+
+                    <div class="first-circle">
+
+                        <svg class="tag d-none d-sm-block"
+                             viewBox="0 0 60 110"
+                             preserveAspectRatio="none"
+                             xmlns="http://www.w3.org/2000/svg">
+
+                            <polygon points="0,0 60,0 60,110 30,80 0,110"
+                                     fill="#A9A27E" />
+
+                        </svg>
+
+                        <img class="circle rounded-circle"
+                             src="images/football1.jpg"
+                             alt="Football">
+
+                    </div>
+
+
+                    <div class="other-circles">
+
+                        <img class="circle rounded-circle"
+                             src="images/basketball3.jpg"
+                             alt="Basketball">
+
+                        <img class="circle rounded-circle"
+                             src="images/basketball2.jpg"
+                             alt="Basketball player">
+
+                        <img class="circle rounded-circle"
+                             src="images/football2.jpg"
+                             alt="Stadium">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="col-lg-10">
+
+            <p class="intro-text fst-italic">
+
+                Sports bring people together. Whether it is football,
+                basketball or running, every game teaches us teamwork,
+                discipline and how to keep going when things get hard.
+                Join our community and follow the latest news,
+                training tips and matches.
+
+            </p>
+
+
+            <div class="row g-3 mb-4">
+
+                <div class="col-12 col-md-4">
+                    <img class="box-img"
+                         src="images/stadium.jpg"
+                         alt="Night match">
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <img class="box-img"
+                         src="images/basketball3.jpg"
+                         alt="Basketball game">
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <img class="box-img"
+                         src="images/football1.jpg"
+                         alt="Crowd at Wembley">
+                </div>
+
+            </div>
+
+            <div class="row g-3 text-center">
+
+                <div class="col-12 col-md-4">
+
+                    <div class="icon-circle bg-green">⚽</div>
+
+                    <h6>Football</h6>
+
+                    <p class="small mb-0">
+                        Live scores, league tables and match reports
+                        from around the world.
+                    </p>
+
+                </div>
+
+                <div class="col-12 col-md-4">
+
+                    <div class="icon-circle bg-orange">🏀</div>
+
+                    <h6>Basketball</h6>
+
+                    <p class="small mb-0">
+                        Player stats, highlights and game analysis
+                        every week.
+                    </p>
+
+                </div>
+
+                <div class="col-12 col-md-4">
+
+                    <div class="icon-circle bg-blue">🏃</div>
+
+                    <h6>Running</h6>
+
+                    <p class="small mb-0">
+                        Training plans and tips for beginners
+                        and experienced runners.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="d-flex align-items-center gap-3 mb-3">
+
+        <h4 class="section-title mb-0">Featured</h4>
+
+        <hr class="section-line flex-grow-1 m-0">
+
+    </div>
+
+
+    <div class="row g-4 mb-4">
+
+        <div class="col-md-6 d-none d-md-block">
+
+            <div class="ratio ratio-16x9 rounded overflow-hidden shadow">
+
+                <video class="w-100" controls>
+
+                    <source src="video/match.mp4" type="video/mp4">
+
+                </video>
+
+            </div>
+
+        </div>
+
+        <div class="col-12 col-md-6">
+
+            <h5 class="d-md-none">Media</h5>
+
+            <p>
+                Watch the most iconic moments in sports history:
+                record-breaking performances, last-second shots
+                and unforgettable comebacks.
+            </p>
+
+            <p>
+                Regular exercise improves your health, your mood
+                and your focus. Start small, stay consistent,
+                and enjoy the game.
+            </p>
+
+        </div>
+
+    </div>
+
+    
+    <div class="row g-3">
+
+        <div class="col-12 col-md-4">
+
+            <img class="box-img"
+                 src="images/basketball3.jpg"
+                 alt="Outdoor court">
+
+        </div>
+
+        <div class="col-12 col-md-4">
+
+            <img class="box-img"
+                 src="images/football2.jpg"
+                 alt="Indoor court">
+
+        </div>
+
+        <div class="col-12 col-md-4">
+
+            <img class="box-img"
+                 src="images/basketball2.jpg"
+                 alt="Basketball practice">
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
